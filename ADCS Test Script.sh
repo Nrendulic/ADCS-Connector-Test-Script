@@ -59,11 +59,11 @@
 
 # What's the hostname of your issuing or stand-alone CA server? 
 # (Just the FQDN host name, no https/ports or anything like that...)
-ADCS_CA_hostname="adcs.my.org"
+CA_hostname="adcs.my.org"
 
 # What's the instance name of the CA? You can run certsrv if you're not sure what it is. 
 # The instance name will be listed right under "Certificate Authority (Local)"
-ADCS_CA_InstanceName="My Issuing CA"
+CA_InstanceName="My Issuing CA"
 
 # What template do you want to use? 
 # If using an enterprise CA, fill this in. 
