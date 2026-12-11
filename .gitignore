@@ -1,0 +1,11 @@
+# adcsc_diagnose.sh writes one work folder per run next to itself. It holds
+# an unencrypted TEST private key and certificates: never commit it.
+ADCSC-diag-*/
+
+# Connector installer outputs and identities
+*.pfx
+*.p12
+*.cer
+*.key
+
+.DS_Store
