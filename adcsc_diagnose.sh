@@ -1037,7 +1037,7 @@ openFolder "$workDir"
 if (( failCount > 0 )); then exit 1; elif (( warnCount > 0 )); then exit 2; else exit 0; fi
 
 # ==========================================================================
-# REFERENCE: responses seen from the Connector (from the original script)
+# REFERENCE: responses seen from the Connector
 #
 # Auto-issue:   {"request-status":{"status":"CR_DISP_ISSUED","message":"Certificate issued"},"request-id":95}
 # Pending:      {"request-status":{"status":"CR_DISP_UNDER_SUBMISSION","message":"Request taken under submission"},"request-id":90}
